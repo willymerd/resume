@@ -123,7 +123,7 @@ const content = {
         hero_contact_btn: "Mari Bekerja Sama",
         story_p2_prefix: "Saya pernah menjadi",
         story_roles: ["bagian dari tim", "seorang founder", "pemilik agensi", "mitra bisnis"],
-        story_p1: "Membangun Sistem Pemasaran Digital End-to-End untuk UMKM selama lebih dari 9 tahun.",
+        story_p1: "Membangun Sistem Pemasaran Digital End-to-End untuk UMKM selama lebih dari 10 tahun.",
         btn_story: "Baca Cerita Lengkap",
         story_paragraphs: [
             "Karir saya tidak dimulai dengan master plan tingkat tinggi; ini dimulai dengan menjual produk online seperti <b>cacing tanah, jamur, sabun susu kambing</b>, dan niche 'tidak seksi' lainnya.",
