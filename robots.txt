@@ -1,5 +1,2 @@
-# robots.txt for Willy Merdiansyah Portfolio
 User-agent: *
-Allow: /
-
-Sitemap: https://willymerdiansyah.com/sitemap.xml
+Disallow: /
