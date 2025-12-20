@@ -22,19 +22,25 @@ const content = {
         exp_item_4_desc: "Utilizing Paid Ads (Meta, Google, TikTok) for rapid testing and large-scale scaling with a focus on ROI and healthy margins.",
         hero_role: "10+ Years Digital Marketing Manager",
         hero_name: "Willy Merdiansyah",
-        hero_tagline: "Digital Marketer with a Co-founder mindset. I bridge technical execution and business goals to drive sustainable profit.",
+        hero_tagline: "Digital Marketer with a <b>Co-founder mindset</b>. I bridge <i>technical execution</i> and business goals to drive sustainable profit.",
         hero_contact_btn: "Let's Work Together",
         story_p2_prefix: "I have been",
         story_roles: ["part of the team", "a founder", "an agency owner", "a business partner"],
         story_p1: "Building End-to-End Digital Marketing Systems for SMBs for over 9 years.",
         btn_story: "Read Full Story",
         story_paragraphs: [
-            "My career began with developing digital strategies for niche products in Indonesia, leveraging product uniqueness to dominate SEO.",
-            "Based in Malang, I educated local youth to establish digital marketing agencies, serving 1,700+ SMB clients.",
-            "I emphasize the evolution of business models into Strategic Partnerships (Co-founder & CMO) for sustainable brand development.",
-            "Collaboration in the Muslim fashion sector resulted in a major brand surviving over 7 years with an international market.",
-            "I remain proficient in using the latest tools, including a Team Operating System for remote team management.",
-            "Now I am looking for opportunities as a Remote Digital Marketing Manager in global companies with a business-level perspective."
+            "My career didn't start with a high-level master plan; it started with selling products online like <b>earthworms, mushrooms, goat’s milk soap</b>, and other 'un-sexy' niches.",
+            "Back then, <i>SEO was the only tool in my belt</i>, and these niche markets were my only laboratory. I had to make them work. That 'survival mode' phase became the foundation of my career, teaching me how to build digital authority from absolute zero and find value in markets that everyone else ignored.",
+            "Success in these niches quickly turned into local demand as business owners saw my results and wanted in on that digital growth.",
+            "Operating from <b>Malang</b>—far from the hype of Jakarta or Bali—I faced a lot of skepticism. Back then, most people in my hometown didn't believe you could build a real career online.",
+            "Instead of moving away, I decided to prove them wrong. I recruited and trained local talent, building a digital marketing agency with a lean team of fewer than 10 people. We didn't just survive; we <b>scaled fast</b>, managing over <b>1,700+ SME clients</b> across Indonesia in just two years. It was my first real lesson in building an efficient, high-volume operation with limited resources.",
+            "But after serving a lot of clients, I hit a wall. I realized that chasing volume was holding me back from building something truly sustainable. I wanted to go deeper. So, I pivoted from being an agency owner to a <b>Strategic Partner (Co-founder & CMO)</b>.",
+            "My first pilot project was with a Muslim fashion brand, <b>Pricilla.id</b>, which had previously been one of my clients. I took full ownership of the marketing and growth strategy, while my partner focused entirely on production and operations.",
+            "Together, we didn't just build a store; we built a <b>7-year legacy</b>. We scaled to 25,000 pcs monthly sales, successfully penetrating markets across Southeast Asia, China, and as far as the U.S., all while providing jobs for <b>200+ local workers</b>. This journey proved that committing to a deep, long-term strategy creates far more impact than just chasing numbers.",
+            "Success with one brand led to more partnerships, and that’s where the real education began.",
+            "I noticed a pattern: many SMEs have great products and even better marketing, yet they still struggle to scale. It was a wake-up call for me. I realized that for a business to truly survive the long haul, <b>high sales aren't enough</b>. You need a solid financial map to keep the cash flowing and strong leadership to keep the team inspired.",
+            "My journey has been about <b>impact</b>—creating sales, creating jobs, and creating digital presence. Now, I want to evolve by understanding the science of longevity. I am seeking a <b>Remote Digital Marketing Manager, Performance Marketer or Social Media Strategist</b> role where I can apply my end-to-end strategic skills to a global landscape. I bring a business-level perspective that treats every campaign as a growth investment.",
+            "My mission is to help your company expand further, while I deeply study how you maintain culture and scale across borders over the long term. I’m not just looking for a job; I’m looking for the <b>missing pieces of my business education</b>."
         ],
         exp_title: "Professional Experience",
         exp_bana_role: "Consultant & Team Builder",
@@ -113,19 +119,25 @@ const content = {
         exp_item_4_desc: "Memanfaatkan Iklan Berbayar (Meta, Google, TikTok) untuk pengujian cepat dan skala besar dengan fokus pada ROI dan margin yang sehat.",
         hero_role: "10+ Tahun Digital Marketing Manager",
         hero_name: "Willy Merdiansyah",
-        hero_tagline: "Digital Marketer dengan mindset Co-founder. Saya menjembatani eksekusi teknis dan tujuan bisnis untuk mendorong profit berkelanjutan.",
+        hero_tagline: "Digital Marketer dengan <b>mindset Co-founder</b>. Saya menjembatani <i>eksekusi teknis</i> dan tujuan bisnis untuk mendorong profit berkelanjutan.",
         hero_contact_btn: "Mari Bekerja Sama",
         story_p2_prefix: "Saya pernah menjadi",
         story_roles: ["bagian dari tim", "seorang founder", "pemilik agensi", "mitra bisnis"],
         story_p1: "Membangun Sistem Pemasaran Digital End-to-End untuk UMKM selama lebih dari 9 tahun.",
         btn_story: "Baca Cerita Lengkap",
         story_paragraphs: [
-            "Karir saya dimulai dengan mengembangkan strategi digital untuk produk niche di Indonesia, memanfaatkan keunikan produk untuk mendominasi SEO.",
-            "Berbasis di Malang, saya mengedukasi pemuda setempat untuk mendirikan agensi pemasaran digital, melayani 1.700+ klien UMKM.",
-            "Saya menonjolkan evolusi model bisnis menjadi Kemitraan Strategis (Co-founder & CMO) untuk pengembangan brand berkelanjutan.",
-            "Kolaborasi di sektor fashion Muslim menghasilkan brand utama yang bertahan lebih dari 7 tahun dengan pasar internasional.",
-            "Saya tetap mahir menggunakan alat terbaru, termasuk Team Operating System untuk manajemen tim remote.",
-            "Kini saya mencari peluang sebagai Remote Digital Marketing Manager di perusahaan global dengan perspektif tingkat bisnis."
+            "Karir saya tidak dimulai dengan master plan tingkat tinggi; ini dimulai dengan menjual produk online seperti <b>cacing tanah, jamur, sabun susu kambing</b>, dan niche 'tidak seksi' lainnya.",
+            "Saat itu, <i>SEO adalah satu-satunya alat yang saya miliki</i>, dan pasar niche ini adalah satu-satunya laboratorium saya. Saya harus membuatnya berhasil. Fase 'mode bertahan hidup' itu menjadi fondasi karir saya, mengajarkan saya cara membangun otoritas digital dari nol mutlak dan menemukan nilai di pasar yang diabaikan orang lain.",
+            "Kesuksesan di niche ini dengan cepat berubah menjadi permintaan lokal karena pemilik bisnis melihat hasil saya dan ingin ikut dalam pertumbuhan digital tersebut.",
+            "Beroperasi dari <b>Malang</b>—jauh dari keriuhan Jakarta atau Bali—saya menghadapi banyak skeptisisme. Saat itu, kebanyakan orang di kampung halaman saya tidak percaya Anda bisa membangun karir nyata secara online.",
+            "Alih-alih pindah, saya memutuskan untuk membuktikan bahwa mereka salah. Saya merekrut dan melatih talenta lokal, membangun agensi pemasaran digital dengan tim kecil kurang dari 10 orang. Kami tidak sekadar bertahan; kami <b>berkembang cepat</b>, mengelola lebih dari <b>1.700+ klien UMKM</b> di seluruh Indonesia hanya dalam dua tahun. Itu adalah pelajaran nyata pertama saya dalam membangun operasional bervolume tinggi yang efisien dengan sumber daya terbatas.",
+            "Namun setelah melayani banyak klien, saya menemui jalan buntu. Saya menyadari bahwa mengejar volume menghambat saya untuk membangun sesuatu yang benar-benar berkelanjutan. Saya ingin masuk lebih dalam. Jadi, saya beralih dari pemilik agensi menjadi <b>Mitra Strategis (Co-founder & CMO)</b>.",
+            "Proyek percontohan pertama saya adalah dengan brand fashion Muslim, <b>Pricilla.id</b>, yang sebelumnya merupakan salah satu klien saya. Saya mengambil tanggung jawab penuh atas strategi pemasaran dan pertumbuhan, sementara mitra saya fokus sepenuhnya pada produksi dan operasional.",
+            "Bersama-sama, kami tidak hanya membangun toko; kami membangun <b>warisan selama 7 tahun</b>. Kami mencapai penjualan bulanan 25.000 pcs, berhasil menembus pasar di seluruh Asia Tenggara, Cina, dan sejauh AS, sambil menyediakan lapangan kerja bagi <b>200+ pekerja lokal</b>. Perjalanan ini membuktikan bahwa berkomitmen pada strategi jangka panjang yang mendalam menciptakan dampak yang jauh lebih besar daripada sekadar mengejar angka.",
+            "Kesuksesan dengan satu brand menghasilkan lebih banyak kemitraan, dan di situ lah pendidikan yang sesungguhnya dimulai.",
+            "Saya melihat sebuah pola: banyak UMKM memiliki produk hebat dan pemasaran yang lebih baik lagi, namun mereka tetap kesulitan untuk berkembang. Itu adalah teguran bagi saya. Saya menyadari bahwa agar bisnis benar-benar bertahan dalam jangka panjang, <b>penjualan tinggi saja tidak cukup</b>. Anda butuh peta keuangan yang solid untuk menjaga arus kas tetap mengalir dan kepemimpinan yang kuat untuk menjaga tim tetap terinspirasi.",
+            "Perjalanan saya adalah tentang <b>dampak</b>—menciptakan penjualan, menciptakan lapangan kerja, dan menciptakan kehadiran digital. Kini, saya ingin berevolusi dengan memahami ilmu tentang keberlanjutan (longevity). Saya mencari peran sebagai <b>Remote Digital Marketing Manager, Performance Marketer, atau Social Media Strategist</b> di mana saya dapat menerapkan keterampilan strategis end-to-end saya ke kancah global. Saya membawa perspektif tingkat bisnis yang memperlakukan setiap kampanye sebagai investasi pertumbuhan.",
+            "Misi saya adalah membantu perusahaan Anda berekspansi lebih jauh, sementara saya mempelajari secara mendalam bagaimana Anda menjaga budaya dan berkembang melintasi batas negara dalam jangka panjang. Saya tidak hanya mencari pekerjaan; saya mencari <b>kepingan teka-teki yang hilang dari pendidikan bisnis saya</b>."
         ],
         exp_title: "Pengalaman Profesional",
         exp_bana_role: "Consultant & Team Builder",
@@ -221,7 +233,7 @@ function updateContent(lang) {
     // Hero
     document.getElementById('hero-role').textContent = data.hero_role;
     document.getElementById('hero-name').textContent = data.hero_name;
-    document.getElementById('hero-tagline').textContent = data.hero_tagline;
+    document.getElementById('hero-tagline').innerHTML = data.hero_tagline; // Changed to innerHTML
     document.getElementById('hero-contact-btn').textContent = data.hero_contact_btn;
 
     // Story
@@ -235,7 +247,7 @@ function updateContent(lang) {
     const keys = ['bana', 'alibaba', 'maghfirah', 'pricilla', 'ideexe'];
     keys.forEach(k => {
         document.getElementById(`exp-${k}-role`).textContent = data[`exp_${k}_role`];
-        document.getElementById(`exp-${k}-desc`).textContent = data[`exp_${k}_desc`];
+        document.getElementById(`exp-${k}-desc`).innerHTML = data[`exp_${k}_desc`]; // Changed to innerHTML
         document.getElementById(`exp-${k}-company-desc`).textContent = data[`exp_${k}_company_desc`];
         const container = document.getElementById(`exp-${k}-chan-list`);
         container.innerHTML = data[`exp_${k}_channels`].map(c => `<div class="channel-item"><div class="channel-dot"></div><span>${c}</span></div>`).join('');
@@ -244,7 +256,7 @@ function updateContent(lang) {
     document.getElementById('exp-nda-desc').textContent = data.exp_nda_desc;
     for (let i = 1; i <= 4; i++) {
         document.getElementById(`exp-nda-${i}-title`).textContent = data[`exp_nda_${i}_title`];
-        document.getElementById(`exp-nda-${i}-desc`).textContent = data[`exp_nda_${i}_desc`];
+        document.getElementById(`exp-nda-${i}-desc`).innerHTML = data[`exp_nda_${i}_desc`]; // Changed to innerHTML
     }
     document.getElementById('exp-pricilla-obj-label').textContent = lang === 'en' ? 'Objective' : 'Tujuan';
     document.getElementById('exp-pricilla-stat-adopt').textContent = data.exp_pricilla_stat_adopt;
@@ -268,10 +280,10 @@ function updateContent(lang) {
 
     // Expertise
     document.getElementById('expertise-title').textContent = data.expertise_title;
-    document.getElementById('expertise-desc').textContent = data.expertise_subtitle;
+    document.getElementById('expertise-desc').innerHTML = data.expertise_subtitle; // Changed to innerHTML
     for (let i = 1; i <= 4; i++) {
         document.getElementById(`exp-item-${i}-title`).textContent = data[`exp_item_${i}_title`];
-        document.getElementById(`exp-item-${i}-desc`).textContent = data[`exp_item_${i}_desc`];
+        document.getElementById(`exp-item-${i}-desc`).innerHTML = data[`exp_item_${i}_desc`]; // Changed to innerHTML
     }
 
     // Portfolio & Contact
@@ -280,7 +292,7 @@ function updateContent(lang) {
     for (let i = 1; i <= 3; i++) {
         document.getElementById(`port-item-${i}-role`).textContent = data[`port_item_${i}_role`];
         document.getElementById(`port-item-${i}-title`).textContent = data[`port_item_${i}_title`];
-        document.getElementById(`port-item-${i}-desc`).textContent = data[`port_item_${i}_desc`];
+        document.getElementById(`port-item-${i}-desc`).innerHTML = data[`port_item_${i}_desc`]; // Changed to innerHTML
     }
     document.getElementById('contact-title').textContent = data.contact_title;
 
