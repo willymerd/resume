@@ -248,12 +248,12 @@ function updateContent(lang) {
     keys.forEach(k => {
         document.getElementById(`exp-${k}-role`).textContent = data[`exp_${k}_role`];
         document.getElementById(`exp-${k}-desc`).innerHTML = data[`exp_${k}_desc`]; // Changed to innerHTML
-        document.getElementById(`exp-${k}-company-desc`).textContent = data[`exp_${k}_company_desc`];
+        document.getElementById(`exp-${k}-company-desc`).innerHTML = data[`exp_${k}_company_desc`]; // Changed to innerHTML
         const container = document.getElementById(`exp-${k}-chan-list`);
         container.innerHTML = data[`exp_${k}_channels`].map(c => `<div class="channel-item"><div class="channel-dot"></div><span>${c}</span></div>`).join('');
     });
     document.getElementById('exp-nda-title').textContent = data.exp_nda_title;
-    document.getElementById('exp-nda-desc').textContent = data.exp_nda_desc;
+    document.getElementById('exp-nda-desc').innerHTML = data.exp_nda_desc; // Changed to innerHTML
     for (let i = 1; i <= 4; i++) {
         document.getElementById(`exp-nda-${i}-title`).textContent = data[`exp_nda_${i}_title`];
         document.getElementById(`exp-nda-${i}-desc`).innerHTML = data[`exp_nda_${i}_desc`]; // Changed to innerHTML
